@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+<title>Tetris</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="gameUI">
+
+<h1>TETRIS</h1>
+
+<div class="top">
+
+<div>
+<p>HOLD</p>
+<canvas id="hold" width="64" height="64"></canvas>
+</div>
+
+<div>
+<p>NEXT</p>
+<canvas id="next" width="64" height="64"></canvas>
+</div>
+
+</div>
+
+<canvas id="game" width="192" height="320"></canvas>
+
+<div class="score">
+
+<p>Score <span id="score">0</span></p>
+<p>Level <span id="level">1</span></p>
+
+</div>
+
+<div class="controls">
+
+<button id="left">◀</button>
+<button id="right">▶</button>
+<button id="down">▼</button>
+
+<button id="rotate">⟳</button>
+<button id="drop">DROP</button>
+<button id="holdBtn">HOLD</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
